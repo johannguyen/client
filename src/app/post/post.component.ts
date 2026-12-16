@@ -20,7 +20,7 @@ export class PostComponent implements OnInit {
   public sortBy = "lastModifiedDate";
   public sortDirection = "desc";
   private stompClient:any;
-  private webSocketMode:string = "on";
+  public webSocketMode:string = "on";
 
   constructor(private postService: PostService, public dialog: MatDialog) { 
     this.initializeWebSocketConnection();

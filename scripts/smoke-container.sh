@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
-url=${1:-http://127.0.0.1:8080}
+url=${1:-http://127.0.0.1:4200}
 i=0
 until curl -fsS "$url/" >/dev/null 2>&1; do
   i=$((i + 1))
